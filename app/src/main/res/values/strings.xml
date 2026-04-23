@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AdAWD</string>
+    <string name="title_activity_lazy_column">lazyColumn</string>
+    <string name="title_activity_t20_teams">T20Teams</string>
+    <string name="title_activity_simple_scroll_example">SimpleScrollExample</string>
+    <string name="title_activity_scroll_example">ScrollExample</string>
+    <string name="title_activity_week1_practice">week1_Practice</string>
+    <string name="title_activity_splash_example">SplashExample</string>
+    <string name="title_activity_progress_bar">ProgressBarActivity</string>
+    <string name="title_activity_campus_feedback_app">CampusFeedbackApp</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_second">SecondActivity</string>
+    <string name="title_activity_pending_intent">PendingIntent</string>
+    <string name="title_activity_pending_intent2">PendingIntent2</string>
+    <string name="title_activity_check_exact_alarm_permission">CheckExactAlarmPermission</string>
+    <string name="title_activity_job_schedular_project_android">JobSchedularProjectAndroid</string>
+    <string name="title_activity_my_job_service">MyJobService</string>
+    <string name="title_activity_smart_alarm_clock_app">SmartAlarmClockApp</string>
+    <string name="title_activity_date_picker_app">DatePickerApp</string>
+</resources>

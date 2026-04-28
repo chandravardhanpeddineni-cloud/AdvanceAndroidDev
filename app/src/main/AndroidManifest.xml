@@ -15,9 +15,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AdAWD">
         <activity
-            android:name=".DatePickerApp"
+            android:name=".formPractice"
             android:exported="true"
-            android:label="@string/title_activity_date_picker_app"
+            android:label="@string/title_activity_form_practice"
             android:theme="@style/Theme.AdAWD" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -26,10 +26,15 @@
             </intent-filter>
         </activity>
         <activity
+            android:name=".DatePickerApp"
+            android:exported="true"
+            android:label="@string/title_activity_date_picker_app"
+            android:theme="@style/Theme.AdAWD"/>
+        <activity
             android:name=".SmartAlarmClockApp"
             android:exported="true"
             android:label="Smart Alarm"
-            android:theme="@style/Theme.AdAWD"/>
+            android:theme="@style/Theme.AdAWD" />
 
         <receiver
             android:name=".AlarmReceiver"

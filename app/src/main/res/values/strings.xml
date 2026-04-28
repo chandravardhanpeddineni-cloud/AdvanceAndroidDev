@@ -17,4 +17,5 @@
     <string name="title_activity_my_job_service">MyJobService</string>
     <string name="title_activity_smart_alarm_clock_app">SmartAlarmClockApp</string>
     <string name="title_activity_date_picker_app">DatePickerApp</string>
+    <string name="title_activity_form_practice">formPractice</string>
 </resources>
